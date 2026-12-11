@@ -2,6 +2,15 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   
   <url>
+    <loc>https://xuan-a-yu.github.io/about/</loc>
+    
+    <lastmod>2026-12-11</lastmod>
+    
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  
+  <url>
     <loc>https://xuan-a-yu.github.io/posts/637c8b1c/</loc>
     
     <lastmod>2026-12-11</lastmod>
@@ -59,15 +68,6 @@
     <loc>https://xuan-a-yu.github.io/posts/b95fa1d6/</loc>
     
     <lastmod>2026-12-06</lastmod>
-    
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  
-  <url>
-    <loc>https://xuan-a-yu.github.io/about/</loc>
-    
-    <lastmod>2026-12-05</lastmod>
     
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
