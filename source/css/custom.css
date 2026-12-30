@@ -20,3 +20,23 @@
 #article-container pre[class*='language-'] .line-numbers-rows {
     display: none !important;
 }
+
+/* ============================================
+   公式与表格：一行放得下就不要冒出横向滚动条
+   ============================================ */
+
+/* 4. MathJax 公式容器默认 overflow-x: auto，亚像素取整会让放得下的公式
+      也长出滚动条（页面上的「拖动黑线」）。滚动能力保留，只隐藏滚动条 */
+#article-container mjx-container {
+    scrollbar-width: none !important;
+    -ms-overflow-style: none !important;
+}
+#article-container mjx-container::-webkit-scrollbar {
+    display: none !important;
+}
+
+/* 5. Butterfly 对表格容器用了 overflow-x: scroll（放得下也永远画一条），
+      改成 auto：真正放不下时才出现滚动条 */
+#article-container .table-wrap {
+    overflow-x: auto !important;
+}

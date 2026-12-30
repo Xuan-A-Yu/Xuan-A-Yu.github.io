@@ -1,0 +1,14 @@
+const fs = require('fs');
+const p = process.argv[2];
+const b = fs.readFileSync(p);
+const s = b.toString('utf8');
+const cnt = (re) => (s.match(re) || []).length;
+console.log('BOM:', b[0] === 0xef && b[1] === 0xbb && b[2] === 0xbf);
+console.log('CRLF:', cnt(/\r\n/g), 'LF-only:', cnt(/\n/g) - cnt(/\r\n/g));
+console.log('DOLLAR2:', cnt(/\$\$/g));
+console.log('TOGGLE_OPEN:', cnt(/\{% hideToggle/g));
+console.log('TOGGLE_CLOSE:', cnt(/\{% endhideToggle/g));
+console.log('EXAM_BAR:', cnt(/🔥 \*\*必考\*\*/g));
+console.log('ANCHOR:', cnt(/span id="exam-/g));
+console.log('TABLE_ROWS:', s.split(/\r?\n/).filter(l => l.startsWith('|')).length);
+console.log('HEADINGS:', s.split(/\r?\n/).filter(l => /^#{1,3} /.test(l)).map(l => l.split(' ')[0] + ':' + l.slice(l.indexOf(' ') + 1)).join(' | '));
